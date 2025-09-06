@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>To-Do List</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>To-Do List</h1>
+
+    <form id="todo-form">
+      <input type="text" id="task-input" placeholder="Tambahkan tugas..." required>
+      <input type="date" id="date-input" required>
+      <button type="submit">+</button>
+    </form>
+
+    <div class="controls">
+      <input type="text" id="filter-input" placeholder="Cari tugas...">
+      <button id="delete-all">Hapus Semua</button>
+    </div>
+    <table id="todo-table">
+      <thead>
+        <tr>
+          <th>Tugas</th>
+          <th>Tanggal</th>
+          <th>Status</th>
+          <th>Aksi</th>
+        </tr>
+      </thead>
+      <tbody id="todo-list">
+        <tr><td colspan="4" class="empty">Belum ada tugas</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
